@@ -1,0 +1,6 @@
+{
+  "userspace_version": "1.1",
+  "build_targets": [
+    ["durgod/dgk6x/hades_ansi", "casper"]
+  ]
+}
