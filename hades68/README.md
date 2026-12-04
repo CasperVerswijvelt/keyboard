@@ -7,11 +7,16 @@ QMK target: `durgod/dgk6x/hades_ansi`, keymap `casper`.
 - **Caps** = hold for layer 2 (tap does nothing). Real Caps Lock = Caps + Tab.
   - `1`-`5`: Vol-, Prev, Play/Pause, Next, Vol+
   - `WASD` / `IJKL`: arrows, Backspace: Delete
-- **Key right of Space** = hold for layer 1
+- **Fn1** (key directly right of Space) = hold for layer 1 – the keycap front legends
   - F1-F12 on number row, F13-F16 on Backspace / `\` / Enter / Right Shift
   - `ASD`: Left/Down/Right, `W`: Up, `P`: PrtScr, Esc: `` ` ``, Tab: `~`
-  - Arrow keys: Left/Right = previous/next RGB effect, Up/Down = brightness
+- **Fn2** (key right of Fn1) = hold for layer 3 – keyboard/LED controls
+  - Up/Down: brightness, Left/Right: previous/next RGB effect
+  - `[` / `]`: effect speed down/up
+  - Space: LEDs on/off
+  - Esc: enter bootloader (for flashing)
   - Home: `EE_CLR` (reset saved settings, e.g. lighting)
+- No Right Alt (its position is Fn1).
 - Solid yellow backlight by default (`config.h`).
 
 ## Files
